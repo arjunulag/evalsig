@@ -39,6 +39,7 @@ A static report with the charts is in `site/index.html`.
 - "Reasoning" and "non-reasoning" mean whatever each published run meant by them. The runs also differ in sampling settings I cannot see.
 - NMF signatures are a description, not a cause. Nothing here says *why* a group of questions is hard.
 - Output-token counts come from a field in the dumps whose exact definition is not documented, so treat the token ratio as a rough scale, not a billing number.
+- Not every benchmark in the dumps is covered. Three have no per-question config at all, one is missing for one run, and I left out a general MMLU split to keep the fetch small. Eleven benchmarks are used.
 - Everything ran on a Windows laptop, CPU only. There is no GPU work in this project at all.
 
 ## How to run it
