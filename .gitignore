@@ -1,0 +1,11 @@
+data/
+*.parquet
+*.png
+shot*.png
+__pycache__/
+*.pyc
+.pytest_cache/
+.vercel/
+.env
+.env.*
+.venv/
